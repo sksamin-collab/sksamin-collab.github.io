@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" role="img" aria-labelledby="catcher-svg-title catcher-svg-desc">
+            <title id="catcher-svg-title">Conceptual isometric view of an AFE2 amnesty catcher</title>
+            <desc id="catcher-svg-desc">
+              Conveyor rails and rollers above a removable catcher bin. One roller is relocated, an elastic
+              guide spans the opening, and a loose item follows a marked interception path into the bin.
+            </desc>
+            <style>.datum-lines{stroke:#2f526b}.rollers,.relocated-roller,.elastic-guide{stroke:#9dbbd2;stroke-width:16;stroke-linecap:round}.rollers circle,.relocated-roller circle,.elastic-guide circle{stroke-width:3;fill:#112538}.relocated-roller{stroke:#45d3ed}.elastic-guide{stroke:#ff884a;stroke-width:7;fill:none}.item-path path{fill:none;stroke:#ff7a32;stroke-width:4;stroke-dasharray:8 7}.item-path{fill:#ff7a32}.callout-lines{stroke:#82ccda;fill:none;stroke-width:2}.callout-labels,.flow-label{font:bold 16px monospace;fill:white}</style><defs>
+              <linearGradient id="railTop" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#dfe8f2" />
+                <stop offset="1" stop-color="#74889f" />
+              </linearGradient>
+              <linearGradient id="railSide" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#587089" />
+                <stop offset="1" stop-color="#263c55" />
+              </linearGradient>
+              <linearGradient id="binFace" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2465a7" stop-opacity=".7" />
+                <stop offset="1" stop-color="#0c2e55" stop-opacity=".88" />
+              </linearGradient>
+              <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="7" result="blur" />
+                <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+              <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+                <path d="M0,0 L8,4 L0,8 Z" fill="#ff7a32" />
+              </marker>
+            </defs>
+
+            <g class="datum-lines" aria-hidden="true">
+              <path d="M90 475H900" /><path d="M145 516H845" />
+              <path d="M115 110V510" /><path d="M866 90V510" />
+              <path d="M135 498l20-10M835 498l20 10" />
+            </g>
+
+            <g class="conveyor-frame">
+              <path d="M165 185L700 86L860 190L323 291Z" fill="url(#railTop)" />
+              <path d="M323 291L860 190V246L323 348Z" fill="url(#railSide)" />
+              <path d="M165 185L323 291V348L165 241Z" fill="#334d68" />
+              <path d="M173 204L697 107L837 197L316 295Z" fill="#071c35" stroke="#8aa0b7" stroke-width="3" />
+            </g>
+
+            <g class="rollers">
+              <path d="M208 200l140 86"/><circle cx="208" cy="200" r="7"/><circle cx="348" cy="286" r="7"/><path d="M270 188l140 86"/><circle cx="270" cy="188" r="7"/><circle cx="410" cy="274" r="7"/><path d="M332 176l140 86"/><circle cx="332" cy="176" r="7"/><circle cx="472" cy="262" r="7"/><path d="M394 164l140 86"/><circle cx="394" cy="164" r="7"/><circle cx="534" cy="250" r="7"/><path d="M518 141l140 86"/><circle cx="518" cy="141" r="7"/><circle cx="658" cy="227" r="7"/><path d="M580 129l140 86"/><circle cx="580" cy="129" r="7"/><circle cx="720" cy="215" r="7"/><path d="M642 117l140 86"/><circle cx="642" cy="117" r="7"/><circle cx="782" cy="203" r="7"/>
+            </g>
+
+            <g class="relocated-roller" filter="url(#softGlow)">
+              <path d="M456 151L596 237" />
+              <circle cx="456" cy="151" r="10" /><circle cx="596" cy="237" r="10" />
+            </g>
+
+            <g class="elastic-guide">
+              <path d="M448 208C490 225 537 248 587 270" />
+              <circle cx="448" cy="208" r="8" /><circle cx="587" cy="270" r="8" />
+            </g>
+
+            <g class="catcher-bin">
+              <path d="M381 280L608 238L715 311L487 354Z" fill="#123e6d" fill-opacity=".45" />
+              <path d="M487 354L715 311V461L487 507Z" fill="url(#binFace)" />
+              <path d="M381 280L487 354V507L381 429Z" fill="#174a7b" fill-opacity=".9" />
+              <path d="M381 280L608 238L715 311L487 354Z" fill="none" stroke="#59a9f6" stroke-width="4" />
+              <path d="M407 321L487 377L690 339" fill="none" stroke="#7cc1ff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="8 8" />
+              <path d="M410 425L487 479L681 441" fill="none" stroke="#7cc1ff" stroke-opacity=".34" stroke-width="2" />
+              <path d="M497 364v119M539 356v119M581 348v119M623 340v119M665 332v119" stroke="#75b6ef" stroke-opacity=".2" />
+              <path d="M374 294L343 313M381 422L344 446M710 320L747 342M706 451L747 472" stroke="#c4d4e4" stroke-width="7" stroke-linecap="round" />
+            </g>
+
+            <g class="item-path">
+              <path d="M390 105C430 126 474 154 501 193C525 228 530 280 540 336" marker-end="url(#arrowOrange)" />
+              <rect x="375" y="91" width="30" height="25" rx="4" transform="rotate(23 390 104)" />
+              <circle cx="540" cy="345" r="7" />
+            </g>
+
+            <g class="callout-lines" aria-hidden="true">
+              <path d="M465 150L300 78H188" /><circle cx="465" cy="150" r="6" />
+              <path d="M520 243L728 96H842" /><circle cx="520" cy="243" r="6" />
+              <path d="M630 404L790 421H892" /><circle cx="630" cy="404" r="6" />
+              <path d="M390 432L258 515H135" /><circle cx="390" cy="432" r="6" />
+            </g>
+            <g class="callout-labels" aria-hidden="true">
+              <text x="113" y="88">ROLLER RELOCATED</text>
+              <text x="760" y="106">ELASTIC GUIDE</text>
+              <text x="790" y="438">REMOVABLE BIN</text>
+              <text x="76" y="531">CLEANOUT ACCESS</text>
+            </g>
+            <text class="flow-label" x="420" y="76">LOOSE-ITEM INTERCEPTION PATH</text>
+          </svg>
